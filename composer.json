@@ -1,10 +1,10 @@
 {
     "name": "blokbay/module-crypto-donations",
-    "description": "Blokbay Crypto Donations for Magento 2: a donate in crypto form (page, CMS widget) with suggested amounts, custom amount and purpose, paid in USDT, USDC, ETH, BTC or SOL straight to your wallet, 1% per donation.",
+    "description": "Crypto donations for Magento 2 and Adobe Commerce by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "type": "magento2-module",
     "version": "1.0.0",
     "license": "MIT",
-    "keywords": ["magento", "adobe commerce", "donations", "donate button", "nonprofit", "crypto", "bitcoin", "usdt", "usdc", "blokbay"],
+    "keywords": ["magento", "adobe commerce", "donations", "donate button", "nonprofit", "crypto", "bitcoin", "usdt", "usdc", "blokbay", "decentralized crypto payment gateway", "non-custodial", "crypto payments", "magento2"],
     "homepage": "https://blokbay.com/crypto-payment-gateway",
     "authors": [{ "name": "Blokbay", "email": "mail@blokbay.com", "homepage": "https://blokbay.com" }],
     "support": { "email": "mail@blokbay.com", "docs": "https://blokbay.com/docs/api" },
