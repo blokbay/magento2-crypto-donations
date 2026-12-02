@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Dieses Modul nutzt die Blokbay-Verbindung der Zahlungsart „Crypto (Blokbay)“: Verbinden oder verbinden Sie Ihr Konto dort, einmal für alle."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",Verbinden Sie Ihr Blokbay-Konto in der Zahlungsart „Crypto (Blokbay)“ (ein Klick): Dieses Modul nutzt deren Schlüssel.
+Open the Blokbay payment settings,Blokbay-Zahlungseinstellungen öffnen
 Crypto donations,Krypto-Spenden
 Donate in crypto,In Krypto spenden
 Please choose an amount between %1 and %2.,Bitte wähle einen Betrag zwischen %1 und %2.
@@ -12,6 +15,22 @@ Thank you,Danke
 Waiting for payment,Wartet auf Zahlung
 Paid,Bezahlt
 Not paid in time,Nicht rechtzeitig bezahlt
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay akzeptiert den gespeicherten geheimen Schlüssel nicht (er wurde ersetzt oder falsch eingegeben): Zahlungen können nicht erstellt werden.
+Connect again,Erneut verbinden
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay ist gerade nicht erreichbar, daher kann der Status nicht angezeigt werden. Lade diese Seite in einer Minute neu."
+Connected: the API keys are valid.,Verbunden: Die API-Schlüssel sind gültig.
+Wallet set: your customers can pay with %s.,Wallet eingerichtet: Deine Kunden können mit %s bezahlen.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,"Noch keine Wallet-Adresse: Kunden können erst bezahlen, wenn du die Adresse hinzufügst, an die du bezahlt werden möchtest."
+Add your wallet,Wallet hinzufügen
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Zahlungsbenachrichtigungen sind nicht eingerichtet: Blokbay kennt die Adresse dieser Website nicht, daher werden Zahlungen erst bestätigt, wenn der Kunde zurückkehrt."
+"Payment notifications go to another site (%s), not to this site.","Zahlungsbenachrichtigungen gehen an eine andere Website (%s), nicht an diese."
+Payment notifications work: last event received on %s.,Zahlungsbenachrichtigungen funktionieren: letztes Ereignis empfangen am %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Bisher ist keine Zahlungsbenachrichtigung auf dieser Website angekommen. Sende ein Testereignis aus deinem Blokbay-Dashboard und lade diese Seite neu.
+Send a test event,Testereignis senden
+Last payment received: %1$s %2$s on %3$s.,Letzte Zahlung erhalten: %1$s %2$s am %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,"Noch keine Zahlung erhalten. Mache eine echte Testzahlung über 1 USD und sieh zu, wie sie in deiner Wallet ankommt."
+Status,Status
+Make a 1 USD test payment,Testzahlung über 1 USD machen
 Blokbay,Blokbay
 Donation form,Spendenformular
 "The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Das Formular befindet sich auf der Seite /blokbaydonate und lässt sich mit dem Widget ""Blokbay crypto donation form"" jeder CMS-Seite oder jedem CMS-Block hinzufügen. Spenden kommen sofort in deiner Wallet an, abzüglich 1 %: Blokbay hält nie die Gelder. Die Zahlungen nutzen die Schlüssel und die Webhook-URL der Zahlungsart ""Crypto (Blokbay)""; die Beträge sind in der Basiswährung des Shops."
@@ -37,7 +56,6 @@ As in the settings,Wie in den Einstellungen
 Yes,Ja
 No,Nein
 ID,ID
-Status,Status
 Amount,Betrag
 Currency,Währung
 Purpose,Zweck

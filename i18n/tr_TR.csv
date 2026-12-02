@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Bu modül ""Crypto (Blokbay)"" ödeme yönteminin Blokbay bağlantısını kullanır: hesabınızı orada bir kez bağlayın veya yeniden bağlayın, hepsi için geçerlidir."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Blokbay hesabınızı ""Crypto (Blokbay)"" ödeme yönteminde bağlayın (tek tıkla): bu modül onun anahtarlarını kullanır."
+Open the Blokbay payment settings,Blokbay ödeme ayarlarını aç
 Crypto donations,Kripto bağışlar
 Donate in crypto,Kripto ile bağış yap
 Please choose an amount between %1 and %2.,Lütfen %1 ile %2 arasında bir tutar seç.
@@ -12,6 +15,22 @@ Thank you,Teşekkürler
 Waiting for payment,Ödeme bekleniyor
 Paid,Ödendi
 Not paid in time,Zamanında ödenmedi
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay kayıtlı gizli anahtarı kabul etmiyor (değiştirilmiş veya yanlış yazılmış): ödeme oluşturulamıyor.
+Connect again,Yeniden bağla
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Şu anda Blokbay'e ulaşılamıyor, bu yüzden durum gösterilemiyor. Bu sayfayı bir dakika sonra yenile."
+Connected: the API keys are valid.,Bağlı: API anahtarları geçerli.
+Wallet set: your customers can pay with %s.,Cüzdan ayarlı: müşterilerin %s ile ödeyebilir.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Henüz cüzdan adresi yok: ödeme almak istediğin adresi ekleyene kadar müşteriler ödeme yapamaz.
+Add your wallet,Cüzdanını ekle
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Ödeme bildirimleri ayarlı değil: Blokbay bu sitenin adresini bilmiyor, bu yüzden ödemeler yalnızca müşteri geri döndüğünde onaylanır."
+"Payment notifications go to another site (%s), not to this site.","Ödeme bildirimleri bu siteye değil, başka bir siteye (%s) gidiyor."
+Payment notifications work: last event received on %s.,Ödeme bildirimleri çalışıyor: son olay %s tarihinde alındı.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Bu siteye henüz hiçbir ödeme bildirimi ulaşmadı. Blokbay panelinden bir test olayı gönder ve bu sayfayı yenile.
+Send a test event,Test olayı gönder
+Last payment received: %1$s %2$s on %3$s.,"Son alınan ödeme: %1$s %2$s, %3$s."
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Henüz ödeme alınmadı. 1 USD tutarında gerçek bir test ödemesi yap ve cüzdanına ulaşmasını izle.
+Status,Durum
+Make a 1 USD test payment,1 USD tutarında test ödemesi yap
 Blokbay,Blokbay
 Donation form,Bağış formu
 "The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Form /blokbaydonate sayfasındadır ve ""Blokbay crypto donation form"" bileşeniyle herhangi bir CMS sayfasına veya bloğuna eklenebilir. Bağışlar yüzde 1 düşülerek hemen cüzdanınıza gelir: Blokbay paraları asla tutmaz. Ödemeler ""Crypto (Blokbay)"" ödeme yönteminin anahtarlarını ve webhook URL'sini kullanır; tutarlar mağazanın temel para birimindedir."
@@ -37,7 +56,6 @@ As in the settings,Ayarlardaki gibi
 Yes,Evet
 No,Hayır
 ID,ID
-Status,Durum
 Amount,Tutar
 Currency,Para birimi
 Purpose,Amaç

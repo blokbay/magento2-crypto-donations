@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","تستخدم هذه الوحدة اتصال Blokbay الخاص بطريقة الدفع ""Crypto (Blokbay)"": اربط حسابك أو أعد ربطه هناك مرة واحدة للجميع."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","اربط حساب Blokbay في طريقة الدفع ""Crypto (Blokbay)"" (بنقرة واحدة): تستخدم هذه الوحدة مفاتيحها."
+Open the Blokbay payment settings,فتح إعدادات الدفع في Blokbay
 Crypto donations,تبرعات بالعملات الرقمية
 Donate in crypto,تبرّع بالعملات الرقمية
 Please choose an amount between %1 and %2.,يرجى اختيار مبلغ بين %1 و%2.
@@ -12,6 +15,22 @@ Thank you,شكرًا لك
 Waiting for payment,بانتظار الدفع
 Paid,مدفوعة
 Not paid in time,لم تُدفع في الوقت المحدد
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,لا يقبل Blokbay المفتاح السري المحفوظ (تم استبداله أو كُتب خطأ): لا يمكن إنشاء المدفوعات.
+Connect again,أعد الربط
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",تعذّر الوصول إلى Blokbay الآن، لذا لا يمكن عرض الحالة. أعد تحميل هذه الصفحة بعد دقيقة.
+Connected: the API keys are valid.,متصل: مفاتيح API صالحة.
+Wallet set: your customers can pay with %s.,المحفظة مضبوطة: يمكن لعملائك الدفع بـ %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,لا يوجد عنوان محفظة بعد: لن يتمكن العملاء من الدفع حتى تضيف العنوان الذي تريد استلام المدفوعات عليه.
+Add your wallet,أضف محفظتك
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",إشعارات الدفع غير مضبوطة: لا يعرف Blokbay عنوان هذا الموقع، لذا لا تُؤكَّد المدفوعات إلا عند عودة العميل.
+"Payment notifications go to another site (%s), not to this site.",إشعارات الدفع تذهب إلى موقع آخر (%s) لا إلى هذا الموقع.
+Payment notifications work: last event received on %s.,إشعارات الدفع تعمل: آخر حدث استُلم في %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,لم يصل أي إشعار دفع إلى هذا الموقع بعد. أرسل حدثًا تجريبيًا من لوحة تحكم Blokbay ثم أعد تحميل هذه الصفحة.
+Send a test event,أرسل حدثًا تجريبيًا
+Last payment received: %1$s %2$s on %3$s.,آخر دفعة مستلمة: %1$s %2$s في %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,لم تُستلم أي دفعة بعد. نفّذ دفعة تجريبية حقيقية بقيمة 1 USD وشاهدها تصل إلى محفظتك.
+Status,الحالة
+Make a 1 USD test payment,نفّذ دفعة تجريبية بقيمة 1 USD
 Blokbay,Blokbay
 Donation form,نموذج التبرع
 "The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","النموذج موجود في الصفحة /blokbaydonate ويمكن إضافته إلى أي صفحة أو كتلة CMS باستخدام أداة ""Blokbay crypto donation form"". تصل التبرعات إلى محفظتك فورًا ناقص 1%: لا تحتفظ Blokbay بالأموال أبدًا. تستخدم المدفوعات مفاتيح طريقة الدفع ""Crypto (Blokbay)"" ورابط الويب هوك الخاص بها؛ والمبالغ بالعملة الأساسية للمتجر."
@@ -37,7 +56,6 @@ As in the settings,كما في الإعدادات
 Yes,نعم
 No,لا
 ID,المعرّف
-Status,الحالة
 Amount,المبلغ
 Currency,العملة
 Purpose,الغرض

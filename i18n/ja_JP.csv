@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.",このモジュールは支払い方法「Crypto (Blokbay)」の Blokbay 接続を使います。アカウントの接続や再接続はそちらで一度行えば、すべてに適用されます。
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",支払い方法「Crypto (Blokbay)」で Blokbay アカウントを接続してください（ワンクリック）。このモジュールはそのキーを使います。
+Open the Blokbay payment settings,Blokbay の支払い設定を開く
 Crypto donations,暗号資産での寄付
 Donate in crypto,暗号資産で寄付する
 Please choose an amount between %1 and %2.,%1 から %2 の間で金額を選んでください。
@@ -12,6 +15,22 @@ Thank you,ありがとうございます
 Waiting for payment,支払い待ち
 Paid,支払い済み
 Not paid in time,期限内に未払い
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,保存されているシークレットキーを Blokbay が受け付けません（置き換えられたか、入力に誤りがあります）。支払いを作成できません。
+Connect again,再接続
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",現在 Blokbay に接続できないため、ステータスを表示できません。1 分後にこのページを再読み込みしてください。
+Connected: the API keys are valid.,接続済み：API キーは有効です。
+Wallet set: your customers can pay with %s.,ウォレット設定済み：お客様は %s で支払えます。
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,ウォレットアドレスが未設定です。受取先アドレスを追加するまで、お客様は支払えません。
+Add your wallet,ウォレットを追加
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",支払い通知が設定されていません。Blokbay がこのサイトのアドレスを把握していないため、支払いはお客様が戻ったときにのみ確認されます。
+"Payment notifications go to another site (%s), not to this site.",支払い通知はこのサイトではなく、別のサイト（%s）に送られています。
+Payment notifications work: last event received on %s.,支払い通知は正常です：最後のイベント受信日時 %s。
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,このサイトにはまだ支払い通知が届いていません。Blokbay ダッシュボードからテストイベントを送信し、このページを再読み込みしてください。
+Send a test event,テストイベントを送信
+Last payment received: %1$s %2$s on %3$s.,最後に受け取った支払い：%1$s %2$s（%3$s）。
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,まだ支払いを受け取っていません。1 USD の実際のテスト支払いを行い、ウォレットに届くのを確認してください。
+Status,ステータス
+Make a 1 USD test payment,1 USD のテスト支払いを行う
 Blokbay,Blokbay
 Donation form,寄付フォーム
 "The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.",フォームは /blokbaydonate ページにあり、ウィジェット「Blokbay crypto donation form」で任意の CMS ページやブロックに追加できます。寄付は1%を差し引いてすぐにあなたのウォレットに届きます。Blokbay が資金を預かることはありません。支払いには決済方法「Crypto (Blokbay)」のキーと Webhook URL を使い、金額はストアの基本通貨です。
@@ -37,7 +56,6 @@ As in the settings,設定どおり
 Yes,はい
 No,いいえ
 ID,ID
-Status,ステータス
 Amount,金額
 Currency,通貨
 Purpose,目的

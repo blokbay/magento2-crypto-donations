@@ -12,7 +12,7 @@ Package `blokbay/module-crypto-donations`, module `Blokbay_Donations`, license M
 Composer: `composer require blokbay/module-crypto-donations`, or copy this folder to `app/code/Blokbay/Donations` (with `Blokbay/Payment` next to it). Then `bin/magento module:enable Blokbay_Donations`, `setup:upgrade`, `setup:di:compile`, `cache:flush`.
 
 ## Configure
-1. Set up the payment method **Crypto (Blokbay)** (keys and webhook URL). One webhook URL serves all Blokbay modules.
+1. Connect your store in the payment method **Crypto (Blokbay)** with one click (**Connect with Blokbay**, or the wallet-only start; keys and webhook URL are set up for you, or paste them by hand under Advanced settings). One webhook URL serves all Blokbay modules.
 2. Stores > Configuration > Blokbay > **Crypto donations**: enable, title, text, button, suggested amounts (up to 8), custom amount with minimum and maximum, purposes (one per line), thank-you message. Amounts are in the base currency of the store (USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED).
 3. The form is on the page `/blokbaydonate`; add it to any CMS page or block with the widget **Blokbay crypto donation form** (its own title, amounts and purposes).
 
@@ -23,4 +23,5 @@ Composer: `composer require blokbay/module-crypto-donations`, or copy this folde
 - Sales > **Crypto donations**: amount, purpose, donor, optional email and message, coin, network, transaction; filters and CSV export.
 
 ## Changelog
+- 1.1.0: Blokbay account status (keys, wallet, payment notifications, last payment) at the top of the settings, with a link to the "Crypto (Blokbay)" payment method where "Connect with Blokbay" (or the wallet-only start) is done once for the whole store; requires the Blokbay payment module 1.3.
 - 1.0.0: first version.

@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys."
+Open the Blokbay payment settings,Open the Blokbay payment settings
 Crypto donations,Crypto donations
 Donate in crypto,Donate in crypto
 Please choose an amount between %1 and %2.,Please choose an amount between %1 and %2.
@@ -12,6 +15,22 @@ Thank you,Thank you
 Waiting for payment,Waiting for payment
 Paid,Paid
 Not paid in time,Not paid in time
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.
+Connect again,Connect again
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+Connected: the API keys are valid.,Connected: the API keys are valid.
+Wallet set: your customers can pay with %s.,Wallet set: your customers can pay with %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,No wallet address yet: customers cannot pay until you add the address where you want to be paid.
+Add your wallet,Add your wallet
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+"Payment notifications go to another site (%s), not to this site.","Payment notifications go to another site (%s), not to this site."
+Payment notifications work: last event received on %s.,Payment notifications work: last event received on %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.
+Send a test event,Send a test event
+Last payment received: %1$s %2$s on %3$s.,Last payment received: %1$s %2$s on %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.
+Status,Status
+Make a 1 USD test payment,Make a 1 USD test payment
 Blokbay,Blokbay
 Donation form,Donation form
 "The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store."
@@ -37,7 +56,6 @@ As in the settings,As in the settings
 Yes,Yes
 No,No
 ID,ID
-Status,Status
 Amount,Amount
 Currency,Currency
 Purpose,Purpose

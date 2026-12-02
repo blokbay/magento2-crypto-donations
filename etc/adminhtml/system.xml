@@ -19,6 +19,9 @@
                    showInStore="1">
                 <label>Donation form</label>
                 <comment>The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget "Blokbay crypto donation form". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the "Crypto (Blokbay)" payment method; the amounts are in the base currency of the store.</comment>
+                <field id="connect" type="label" sortOrder="0" showInDefault="1">
+                    <frontend_model>Blokbay\Donations\Block\Adminhtml\System\Config\ConnectStatus</frontend_model>
+                </field>
                 <field id="active" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1"
                        showInStore="1">
                     <label>Enabled</label>

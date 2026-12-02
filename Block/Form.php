@@ -8,6 +8,8 @@ namespace Blokbay\Donations\Block;
 
 use Blokbay\Donations\Model\Config;
 use Blokbay\Donations\Model\Rules;
+use Blokbay\Payment\Model\ConnectCore;
+use Magento\Framework\FlagManager;
 use Magento\Framework\Locale\CurrencyInterface;
 use Magento\Framework\View\Element\Template;
 use Magento\Framework\View\Element\Template\Context;
@@ -28,6 +30,7 @@ class Form extends Template implements BlockInterface
      * @param Config $config
      * @param Rules $rules
      * @param CurrencyInterface $localeCurrency
+     * @param FlagManager $flags
      * @param array $data
      */
     public function __construct(
@@ -35,6 +38,7 @@ class Form extends Template implements BlockInterface
         private readonly Config $config,
         private readonly Rules $rules,
         private readonly CurrencyInterface $localeCurrency,
+        private readonly FlagManager $flags,
         array $data = []
     ) {
         parent::__construct($context, $data);
@@ -84,7 +88,13 @@ class Form extends Template implements BlockInterface
     public function text(string $key): string
     {
         $own = trim((string) $this->getData($key));
-        return $own !== '' ? $own : $this->config->value($key);
+        $text = $own !== '' ? $own : $this->config->value($key);
+        if ($key === 'intro') {
+            // Only the coins the Blokbay account can receive (saved by the status panel of the admin).
+            $coins = $this->flags->getFlagData('blokbay_connect_coins');
+            $text = ConnectCore::onlyMyCoins($text, is_array($coins) ? $coins : []);
+        }
+        return $text;
     }
 
     /**
