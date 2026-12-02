@@ -1,5 +1,7 @@
 # Blokbay Crypto Donations for Magento 2 (2.4.6 to 2.4.9)
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 Accept donations in crypto from your Magento store: USDT, USDC, ETH, BTC and SOL. The donation arrives in your wallet the moment it is paid; Blokbay never holds the funds, no documents are needed and the fee is a fixed 1% per donation, with no monthly cost.
