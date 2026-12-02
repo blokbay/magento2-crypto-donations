@@ -1,0 +1,64 @@
+Crypto donations,加密货币捐款
+Donate in crypto,用加密货币捐款
+Please choose an amount between %1 and %2.,请选择 %1 到 %2 之间的金额。
+Please choose an amount of at least %1.,请选择至少 %1 的金额。
+Please choose a purpose from the list.,请从列表中选择用途。
+Please check the email address.,请检查电子邮件地址。
+Too many attempts. Please try again in a few minutes.,尝试次数过多。请几分钟后再试。
+The form has changed. Please reload the page and try again.,表单已更改。请刷新页面后重试。
+Crypto donations are not available at the moment.,加密货币捐赠暂不可用。
+The crypto payment could not be created. Please try again in a few minutes.,无法创建加密货币付款。请几分钟后重试。
+Thank you,谢谢
+Waiting for payment,等待付款
+Paid,已支付
+Not paid in time,未按时支付
+Blokbay,Blokbay
+Donation form,捐赠表单
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.",表单位于 /blokbaydonate 页面，并可通过“Blokbay crypto donation form”小部件添加到任意 CMS 页面或区块。捐款扣除 1% 后立即到达您的钱包：Blokbay 从不持有资金。付款使用“Crypto (Blokbay)”支付方式的密钥和 Webhook 地址；金额以商店的基础货币计。
+Enabled,启用
+Title,标题
+Text above the form,表单上方的文字
+Button,按钮
+Suggested amounts,建议金额
+"Separated by commas, up to 8, for example 10,25,50,100.","用逗号分隔，最多 8 个，例如 10,25,50,100。"
+Allow a custom amount,允许自定义金额
+Minimum custom amount,自定义金额下限
+Maximum custom amount,自定义金额上限
+0 = no maximum.,0 = 不设上限。
+Purposes,用途
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,每行一个。只有一个用途时显示为文字；多个用途时变为捐赠者可选择的列表。留空：不设用途。
+Thank-you message,感谢信息
+Blokbay crypto donation form,Blokbay 加密货币捐赠表单
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.",加密货币捐赠：建议金额、自定义金额和用途，直接付至您的钱包。
+Empty: the title of the settings.,留空：使用设置中的标题。
+"Separated by commas, up to 8. Empty: the amounts of the settings.",用逗号分隔，最多 8 个。留空：使用设置中的金额。
+Separated by commas. Empty: the purposes of the settings.,用逗号分隔。留空：使用设置中的用途。
+As in the settings,与设置相同
+Yes,是
+No,否
+ID,ID
+Status,状态
+Amount,金额
+Currency,货币
+Purpose,用途
+Donor,捐赠者
+Email,电子邮箱
+Message,留言
+Coin,币种
+Network,网络
+Transaction,交易
+Created,创建时间
+Amount (%1),金额（%1）
+Other amount,其他金额
+Between %1 and %2.,介于 %1 和 %2 之间。
+From %1.,最低 %1。
+Purpose: %1,用途：%1
+Name (optional),姓名（可选）
+Email for the receipt (optional),接收凭证的邮箱（可选）
+Message (optional),留言（可选）
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,您将在下一页选择币种和网络，并从您的钱包或交易所付款。
+This link is not valid.,此链接无效。
+Donation received: %1.,已收到捐赠：%1。
+Transaction: %1,交易：%1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,我们正在等待您的捐赠在区块链上确认。请几分钟后刷新此页面。
+This donation was not paid in time. You can start a new one from the donation page.,此捐赠未按时付款。您可以在捐赠页面重新发起。

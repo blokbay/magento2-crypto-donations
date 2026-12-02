@@ -1,0 +1,64 @@
+Crypto donations,تبرعات بالعملات الرقمية
+Donate in crypto,تبرّع بالعملات الرقمية
+Please choose an amount between %1 and %2.,يرجى اختيار مبلغ بين %1 و%2.
+Please choose an amount of at least %1.,اختر مبلغًا لا يقل عن %1.
+Please choose a purpose from the list.,اختر غرضًا من القائمة.
+Please check the email address.,تحقق من عنوان البريد الإلكتروني.
+Too many attempts. Please try again in a few minutes.,محاولات كثيرة جدًا. حاول مرة أخرى بعد دقائق.
+The form has changed. Please reload the page and try again.,تغيّر النموذج. أعد تحميل الصفحة وحاول مجددًا.
+Crypto donations are not available at the moment.,التبرعات بالعملات المشفرة غير متاحة حاليًا.
+The crypto payment could not be created. Please try again in a few minutes.,تعذر إنشاء الدفعة بالعملات المشفرة. يرجى المحاولة مرة أخرى بعد بضع دقائق.
+Thank you,شكرًا لك
+Waiting for payment,بانتظار الدفع
+Paid,مدفوعة
+Not paid in time,لم تُدفع في الوقت المحدد
+Blokbay,Blokbay
+Donation form,نموذج التبرع
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","النموذج موجود في الصفحة /blokbaydonate ويمكن إضافته إلى أي صفحة أو كتلة CMS باستخدام أداة ""Blokbay crypto donation form"". تصل التبرعات إلى محفظتك فورًا ناقص 1%: لا تحتفظ Blokbay بالأموال أبدًا. تستخدم المدفوعات مفاتيح طريقة الدفع ""Crypto (Blokbay)"" ورابط الويب هوك الخاص بها؛ والمبالغ بالعملة الأساسية للمتجر."
+Enabled,مفعّل
+Title,العنوان
+Text above the form,النص فوق النموذج
+Button,الزر
+Suggested amounts,المبالغ المقترحة
+"Separated by commas, up to 8, for example 10,25,50,100.","مفصولة بفواصل، حتى 8، مثل 10,25,50,100."
+Allow a custom amount,السماح بمبلغ مخصص
+Minimum custom amount,الحد الأدنى للمبلغ المخصص
+Maximum custom amount,الحد الأقصى للمبلغ المخصص
+0 = no maximum.,0 = بلا حد أقصى.
+Purposes,الأغراض
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,واحد في كل سطر. يظهر الغرض الواحد كنص؛ وتصبح الأغراض المتعددة قائمة يختار منها المتبرع. فارغ: بلا غرض.
+Thank-you message,رسالة الشكر
+Blokbay crypto donation form,نموذج Blokbay للتبرع بالعملات المشفرة
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.",تبرع بالعملات المشفرة: مبالغ مقترحة ومبلغ مخصص وغرض، تُدفع مباشرة إلى محفظتك.
+Empty: the title of the settings.,فارغ: عنوان الإعدادات.
+"Separated by commas, up to 8. Empty: the amounts of the settings.",مفصولة بفواصل، حتى 8. فارغ: مبالغ الإعدادات.
+Separated by commas. Empty: the purposes of the settings.,مفصولة بفواصل. فارغ: أغراض الإعدادات.
+As in the settings,كما في الإعدادات
+Yes,نعم
+No,لا
+ID,المعرّف
+Status,الحالة
+Amount,المبلغ
+Currency,العملة
+Purpose,الغرض
+Donor,المتبرع
+Email,البريد الإلكتروني
+Message,الرسالة
+Coin,العملة
+Network,الشبكة
+Transaction,المعاملة
+Created,تاريخ الإنشاء
+Amount (%1),المبلغ (%1)
+Other amount,مبلغ آخر
+Between %1 and %2.,بين %1 و%2.
+From %1.,ابتداءً من %1.
+Purpose: %1,الغرض: %1
+Name (optional),الاسم (اختياري)
+Email for the receipt (optional),البريد الإلكتروني للإيصال (اختياري)
+Message (optional),رسالة (اختياري)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,تختار العملة والشبكة في الصفحة التالية وتدفع من محفظتك أو من منصة تداول.
+This link is not valid.,هذا الرابط غير صالح.
+Donation received: %1.,تم استلام التبرع: %1.
+Transaction: %1,المعاملة: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,ننتظر تأكيد تبرعك على البلوكشين. أعد تحميل هذه الصفحة بعد دقائق.
+This donation was not paid in time. You can start a new one from the donation page.,لم يُدفع هذا التبرع في الوقت المحدد. يمكنك بدء تبرع جديد من صفحة التبرعات.

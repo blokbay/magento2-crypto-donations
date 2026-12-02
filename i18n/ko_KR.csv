@@ -1,0 +1,64 @@
+Crypto donations,암호화폐 기부
+Donate in crypto,암호화폐로 기부하기
+Please choose an amount between %1 and %2.,%1에서 %2 사이의 금액을 선택하세요.
+Please choose an amount of at least %1.,%1 이상의 금액을 선택하세요.
+Please choose a purpose from the list.,목록에서 용도를 선택하세요.
+Please check the email address.,이메일 주소를 확인하세요.
+Too many attempts. Please try again in a few minutes.,시도 횟수가 너무 많습니다. 몇 분 후 다시 시도하세요.
+The form has changed. Please reload the page and try again.,양식이 변경되었습니다. 페이지를 새로고침한 후 다시 시도하세요.
+Crypto donations are not available at the moment.,현재 암호화폐 기부를 이용할 수 없습니다.
+The crypto payment could not be created. Please try again in a few minutes.,암호화폐 결제를 생성할 수 없습니다. 몇 분 후 다시 시도하세요.
+Thank you,감사합니다
+Waiting for payment,결제 대기 중
+Paid,결제 완료
+Not paid in time,기한 내 미결제
+Blokbay,Blokbay
+Donation form,기부 양식
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","양식은 /blokbaydonate 페이지에 있으며 'Blokbay crypto donation form' 위젯으로 어떤 CMS 페이지나 블록에도 추가할 수 있습니다. 기부금은 1%를 뺀 금액이 즉시 지갑에 도착합니다. Blokbay는 자금을 보관하지 않습니다. 결제에는 'Crypto (Blokbay)' 결제 수단의 키와 웹훅 URL이 사용되며, 금액은 스토어의 기본 통화입니다."
+Enabled,사용
+Title,제목
+Text above the form,양식 위 문구
+Button,버튼
+Suggested amounts,추천 금액
+"Separated by commas, up to 8, for example 10,25,50,100.","쉼표로 구분, 최대 8개, 예: 10,25,50,100."
+Allow a custom amount,직접 입력 금액 허용
+Minimum custom amount,직접 입력 최소 금액
+Maximum custom amount,직접 입력 최대 금액
+0 = no maximum.,0 = 최대 한도 없음.
+Purposes,용도
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,"한 줄에 하나씩. 용도가 하나면 문구로 표시되고, 여러 개면 기부자가 고르는 목록이 됩니다. 비워 두면 용도 없음."
+Thank-you message,감사 메시지
+Blokbay crypto donation form,Blokbay 암호화폐 기부 양식
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","암호화폐 기부: 추천 금액, 직접 입력 금액, 용도. 지갑으로 바로 결제됩니다."
+Empty: the title of the settings.,비워 두면 설정의 제목.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","쉼표로 구분, 최대 8개. 비워 두면 설정의 금액."
+Separated by commas. Empty: the purposes of the settings.,쉼표로 구분. 비워 두면 설정의 용도.
+As in the settings,설정과 같게
+Yes,예
+No,아니요
+ID,ID
+Status,상태
+Amount,금액
+Currency,통화
+Purpose,목적
+Donor,기부자
+Email,이메일
+Message,메시지
+Coin,코인
+Network,네트워크
+Transaction,거래
+Created,생성일
+Amount (%1),금액(%1)
+Other amount,다른 금액
+Between %1 and %2.,%1에서 %2 사이.
+From %1.,%1부터.
+Purpose: %1,목적: %1
+Name (optional),이름(선택)
+Email for the receipt (optional),영수증 받을 이메일(선택)
+Message (optional),메시지(선택)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,다음 페이지에서 코인과 네트워크를 선택하고 지갑이나 거래소에서 결제합니다.
+This link is not valid.,유효하지 않은 링크입니다.
+Donation received: %1.,기부금이 접수되었습니다: %1.
+Transaction: %1,거래: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,블록체인에서 기부 확인을 기다리고 있습니다. 몇 분 후 이 페이지를 새로고침하세요.
+This donation was not paid in time. You can start a new one from the donation page.,이 기부는 기한 내에 결제되지 않았습니다. 기부 페이지에서 새로 시작할 수 있습니다.

@@ -1,0 +1,82 @@
+<?php
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+/** @var \Blokbay\Donations\Block\Form $block */
+/** @var \Magento\Framework\Escaper $escaper */
+if (!$block->isAvailable()) {
+    return;
+}
+$form = $block->getForm();
+$uid = $block->uid();
+[$min, $max] = $block->limits();
+$cur = $form['currency'];
+$step = \Blokbay\Donations\Model\Rules::CURRENCIES[$cur] ? '0.01' : '1';
+?>
+<form class="form blokbay-donate" id="<?= $escaper->escapeHtmlAttr($uid) ?>" method="post"
+      action="<?= $escaper->escapeUrl($block->getActionUrl()) ?>" data-blokbay-donate="1">
+    <?= $block->getBlockHtml('formkey') ?>
+    <input type="hidden" name="cfg" value="<?= $escaper->escapeHtmlAttr($block->getSigned($form)) ?>">
+    <fieldset class="fieldset">
+        <legend class="legend"><span><?= $escaper->escapeHtml($block->text('title')) ?></span></legend>
+        <?php if ($block->text('intro') !== ''): ?>
+            <p><?= $escaper->escapeHtml($block->text('intro')) ?></p>
+        <?php endif; ?>
+        <div class="field required">
+            <span class="label"><?= $escaper->escapeHtml(__('Amount (%1)', $cur)) ?></span>
+            <div class="control">
+                <?php foreach ($form['amounts'] as $i => $amount): ?>
+                    <label class="blokbay-donate-amount">
+                        <input type="radio" name="amount" value="<?= (int) $i ?>" <?= $i === 0 ? 'checked' : '' ?>>
+                        <?= $escaper->escapeHtml($block->money($amount, $cur)) ?>
+                    </label>
+                <?php endforeach; ?>
+                <?php if ($form['custom']): ?>
+                    <label class="blokbay-donate-amount">
+                        <input type="radio" name="amount" value="custom" <?= !$form['amounts'] ? 'checked' : '' ?>>
+                        <?= $escaper->escapeHtml(__('Other amount')) ?>
+                    </label>
+                    <input type="number" inputmode="decimal" name="custom" step="<?= $escaper->escapeHtmlAttr($step) ?>"
+                           min="<?= $escaper->escapeHtmlAttr((string) $min) ?>"
+                           <?= $max > 0 ? 'max="' . $escaper->escapeHtmlAttr((string) $max) . '"' : '' ?>
+                           aria-label="<?= $escaper->escapeHtmlAttr(__('Other amount')) ?>">
+                    <div class="note"><?= $escaper->escapeHtml($max > 0
+                        ? __('Between %1 and %2.', $block->money((string) $min, $cur), $block->money((string) $max, $cur))
+                        : __('From %1.', $block->money((string) $min, $cur))) ?></div>
+                <?php endif; ?>
+            </div>
+        </div>
+        <?php if (count($form['purposes']) === 1): ?>
+            <p class="blokbay-donate-purpose"><?= $escaper->escapeHtml(__('Purpose: %1', $form['purposes'][0])) ?></p>
+        <?php elseif ($form['purposes']): ?>
+            <div class="field required">
+                <label class="label" for="<?= $escaper->escapeHtmlAttr($uid) ?>-purpose"><span><?= $escaper->escapeHtml(__('Purpose')) ?></span></label>
+                <div class="control">
+                    <select name="purpose" id="<?= $escaper->escapeHtmlAttr($uid) ?>-purpose">
+                        <?php foreach ($form['purposes'] as $i => $p): ?>
+                            <option value="<?= (int) $i ?>"><?= $escaper->escapeHtml($p) ?></option>
+                        <?php endforeach; ?>
+                    </select>
+                </div>
+            </div>
+        <?php endif; ?>
+        <div class="field">
+            <label class="label" for="<?= $escaper->escapeHtmlAttr($uid) ?>-name"><span><?= $escaper->escapeHtml(__('Name (optional)')) ?></span></label>
+            <div class="control"><input type="text" name="name" maxlength="120" id="<?= $escaper->escapeHtmlAttr($uid) ?>-name"></div>
+        </div>
+        <div class="field">
+            <label class="label" for="<?= $escaper->escapeHtmlAttr($uid) ?>-email"><span><?= $escaper->escapeHtml(__('Email for the receipt (optional)')) ?></span></label>
+            <div class="control"><input type="email" name="email" maxlength="255" id="<?= $escaper->escapeHtmlAttr($uid) ?>-email"></div>
+        </div>
+        <div class="field">
+            <label class="label" for="<?= $escaper->escapeHtmlAttr($uid) ?>-message"><span><?= $escaper->escapeHtml(__('Message (optional)')) ?></span></label>
+            <div class="control"><textarea name="message" maxlength="500" rows="2" id="<?= $escaper->escapeHtmlAttr($uid) ?>-message"></textarea></div>
+        </div>
+    </fieldset>
+    <div class="actions-toolbar">
+        <div class="primary">
+            <button type="submit" class="action primary"><span><?= $escaper->escapeHtml($block->text('button')) ?></span></button>
+        </div>
+    </div>
+    <p class="note"><?= $escaper->escapeHtml(__('You choose the coin and the network on the next page and pay from your wallet or an exchange.')) ?></p>
+</form>

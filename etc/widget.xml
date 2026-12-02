@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<widgets xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Widget:etc/widget.xsd">
+    <widget id="blokbay_donation_form" class="Blokbay\Donations\Block\Form" is_email_compatible="false">
+        <label translate="true">Blokbay crypto donation form</label>
+        <description translate="true">Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.</description>
+        <parameters>
+            <parameter name="title" xsi:type="text" visible="true">
+                <label translate="true">Title</label>
+                <description translate="true">Empty: the title of the settings.</description>
+            </parameter>
+            <parameter name="amounts" xsi:type="text" visible="true">
+                <label translate="true">Suggested amounts</label>
+                <description translate="true">Separated by commas, up to 8. Empty: the amounts of the settings.</description>
+            </parameter>
+            <parameter name="purposes" xsi:type="text" visible="true">
+                <label translate="true">Purposes</label>
+                <description translate="true">Separated by commas. Empty: the purposes of the settings.</description>
+            </parameter>
+            <parameter name="allow_custom" xsi:type="select" visible="true">
+                <label translate="true">Allow a custom amount</label>
+                <options>
+                    <option name="default" value="" selected="true">
+                        <label translate="true">As in the settings</label>
+                    </option>
+                    <option name="yes" value="1">
+                        <label translate="true">Yes</label>
+                    </option>
+                    <option name="no" value="0">
+                        <label translate="true">No</label>
+                    </option>
+                </options>
+            </parameter>
+            <parameter name="button" xsi:type="text" visible="true">
+                <label translate="true">Button</label>
+            </parameter>
+        </parameters>
+    </widget>
+</widgets>

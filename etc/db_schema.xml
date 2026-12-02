@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="blokbay_donation" resource="default" engine="innodb" comment="Blokbay crypto donations">
+        <column xsi:type="int" name="entity_id" unsigned="true" nullable="false" identity="true" comment="ID"/>
+        <column xsi:type="varchar" name="status" length="10" nullable="false" default="pending"
+                comment="pending, paid or expired"/>
+        <column xsi:type="smallint" name="store_id" unsigned="true" nullable="false" default="0" comment="Store"/>
+        <column xsi:type="decimal" name="amount" scale="4" precision="20" unsigned="false" nullable="false"
+                default="0" comment="Amount"/>
+        <column xsi:type="varchar" name="currency" length="3" nullable="false" default="USD" comment="Currency"/>
+        <column xsi:type="varchar" name="purpose" length="120" nullable="false" default="" comment="Purpose"/>
+        <column xsi:type="varchar" name="donor_name" length="120" nullable="false" default="" comment="Donor name"/>
+        <column xsi:type="varchar" name="email" length="255" nullable="false" default="" comment="Donor email"/>
+        <column xsi:type="varchar" name="message" length="500" nullable="false" default="" comment="Message"/>
+        <column xsi:type="varchar" name="reference" length="64" nullable="false" default="" comment="Payment reference"/>
+        <column xsi:type="varchar" name="payment_id" length="64" nullable="false" default="" comment="Blokbay payment"/>
+        <column xsi:type="varchar" name="token" length="64" nullable="false" default="" comment="Thank-you page key"/>
+        <column xsi:type="varchar" name="coin" length="20" nullable="false" default="" comment="Coin"/>
+        <column xsi:type="varchar" name="network" length="40" nullable="false" default="" comment="Network"/>
+        <column xsi:type="varchar" name="tx" length="128" nullable="false" default="" comment="Transaction"/>
+        <column xsi:type="timestamp" name="paid_at" on_update="false" nullable="true" comment="Paid"/>
+        <column xsi:type="timestamp" name="created_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Created"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="entity_id"/>
+        </constraint>
+        <index referenceId="BLOKBAY_DONATION_STATUS" indexType="btree">
+            <column name="status"/>
+        </index>
+        <index referenceId="BLOKBAY_DONATION_PAYMENT_ID" indexType="btree">
+            <column name="payment_id"/>
+        </index>
+    </table>
+</schema>

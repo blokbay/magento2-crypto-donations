@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <blokbay_donations>
+            <general>
+                <active>0</active>
+                <title>Support our work</title>
+                <intro>Donate in crypto: USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange.</intro>
+                <button>Donate in crypto</button>
+                <amounts>10,25,50,100</amounts>
+                <allow_custom>1</allow_custom>
+                <min_amount>5</min_amount>
+                <max_amount>10000</max_amount>
+                <purposes/>
+                <thanks>Thank you for your donation!</thanks>
+            </general>
+        </blokbay_donations>
+    </default>
+</config>

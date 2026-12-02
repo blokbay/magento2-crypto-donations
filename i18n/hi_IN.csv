@@ -1,0 +1,64 @@
+Crypto donations,क्रिप्टो दान
+Donate in crypto,क्रिप्टो में दान करें
+Please choose an amount between %1 and %2.,कृपया %1 और %2 के बीच राशि चुनें।
+Please choose an amount of at least %1.,कम से कम %1 की राशि चुनें।
+Please choose a purpose from the list.,सूची से कोई उद्देश्य चुनें।
+Please check the email address.,ईमेल पता जाँचें।
+Too many attempts. Please try again in a few minutes.,बहुत अधिक प्रयास। कुछ मिनट बाद फिर कोशिश करें।
+The form has changed. Please reload the page and try again.,फ़ॉर्म बदल गया है। पेज फिर से लोड करें और दोबारा कोशिश करें।
+Crypto donations are not available at the moment.,क्रिप्टो दान अभी उपलब्ध नहीं हैं।
+The crypto payment could not be created. Please try again in a few minutes.,क्रिप्टो पेमेंट नहीं बनाया जा सका। कृपया कुछ मिनट बाद फिर से कोशिश करें।
+Thank you,धन्यवाद
+Waiting for payment,भुगतान का इंतज़ार
+Paid,भुगतान हो गया
+Not paid in time,समय पर भुगतान नहीं हुआ
+Blokbay,Blokbay
+Donation form,दान फ़ॉर्म
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","फ़ॉर्म /blokbaydonate पेज पर है और ""Blokbay crypto donation form"" विजेट से किसी भी CMS पेज या ब्लॉक में जोड़ा जा सकता है। दान 1% घटाकर तुरंत आपके वॉलेट में आते हैं: Blokbay कभी धनराशि नहीं रखता। भुगतान ""Crypto (Blokbay)"" भुगतान तरीके की कुंजियाँ और वेबहुक URL इस्तेमाल करते हैं; राशियाँ स्टोर की मूल मुद्रा में होती हैं।"
+Enabled,सक्रिय
+Title,शीर्षक
+Text above the form,फ़ॉर्म के ऊपर का पाठ
+Button,बटन
+Suggested amounts,सुझाई गई राशियाँ
+"Separated by commas, up to 8, for example 10,25,50,100.","कॉमा से अलग, अधिकतम 8, जैसे 10,25,50,100।"
+Allow a custom amount,मनचाही राशि की अनुमति दें
+Minimum custom amount,मनचाही राशि की न्यूनतम सीमा
+Maximum custom amount,मनचाही राशि की अधिकतम सीमा
+0 = no maximum.,0 = कोई अधिकतम सीमा नहीं।
+Purposes,उद्देश्य
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,हर पंक्ति में एक। एक उद्देश्य पाठ के रूप में दिखता है; कई उद्देश्य एक सूची बनते हैं जिसमें से दानदाता चुनता है। खाली: कोई उद्देश्य नहीं।
+Thank-you message,धन्यवाद संदेश
+Blokbay crypto donation form,Blokbay क्रिप्टो दान फ़ॉर्म
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","क्रिप्टो में दान: सुझाई गई राशियाँ, मनचाही राशि और उद्देश्य, सीधे आपके वॉलेट में भुगतान।"
+Empty: the title of the settings.,खाली: सेटिंग का शीर्षक।
+"Separated by commas, up to 8. Empty: the amounts of the settings.","कॉमा से अलग, अधिकतम 8। खाली: सेटिंग की राशियाँ।"
+Separated by commas. Empty: the purposes of the settings.,कॉमा से अलग। खाली: सेटिंग के उद्देश्य।
+As in the settings,सेटिंग के अनुसार
+Yes,हाँ
+No,नहीं
+ID,ID
+Status,स्थिति
+Amount,राशि
+Currency,मुद्रा
+Purpose,उद्देश्य
+Donor,दानदाता
+Email,ईमेल
+Message,संदेश
+Coin,कॉइन
+Network,नेटवर्क
+Transaction,लेन-देन
+Created,बनाया गया
+Amount (%1),राशि (%1)
+Other amount,अन्य राशि
+Between %1 and %2.,%1 और %2 के बीच।
+From %1.,%1 से।
+Purpose: %1,उद्देश्य: %1
+Name (optional),नाम (वैकल्पिक)
+Email for the receipt (optional),रसीद के लिए ईमेल (वैकल्पिक)
+Message (optional),संदेश (वैकल्पिक)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,अगले पेज पर कॉइन और नेटवर्क चुनें और अपने वॉलेट या एक्सचेंज से भुगतान करें।
+This link is not valid.,यह लिंक मान्य नहीं है।
+Donation received: %1.,दान मिल गया: %1।
+Transaction: %1,लेन-देन: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,हम ब्लॉकचेन पर आपके दान की पुष्टि की प्रतीक्षा कर रहे हैं। कुछ मिनट बाद यह पेज फिर से लोड करें।
+This donation was not paid in time. You can start a new one from the donation page.,इस दान का भुगतान समय पर नहीं हुआ। आप दान पेज से नया दान शुरू कर सकते हैं।

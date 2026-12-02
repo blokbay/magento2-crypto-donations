@@ -1,0 +1,64 @@
+Crypto donations,Крипто-пожертвования
+Donate in crypto,Пожертвовать в крипте
+Please choose an amount between %1 and %2.,Выбери сумму от %1 до %2.
+Please choose an amount of at least %1.,Выберите сумму не меньше %1.
+Please choose a purpose from the list.,Выберите назначение из списка.
+Please check the email address.,Проверьте адрес электронной почты.
+Too many attempts. Please try again in a few minutes.,Слишком много попыток. Повторите через несколько минут.
+The form has changed. Please reload the page and try again.,Форма изменилась. Обновите страницу и попробуйте снова.
+Crypto donations are not available at the moment.,Пожертвования в криптовалюте сейчас недоступны.
+The crypto payment could not be created. Please try again in a few minutes.,Не удалось создать криптоплатёж. Попробуй ещё раз через несколько минут.
+Thank you,Спасибо
+Waiting for payment,Ожидает оплаты
+Paid,Оплачено
+Not paid in time,Не оплачено вовремя
+Blokbay,Blokbay
+Donation form,Форма пожертвования
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Форма находится на странице /blokbaydonate, её можно добавить на любую страницу или в блок CMS с помощью виджета «Blokbay crypto donation form». Пожертвования сразу поступают на ваш кошелёк за вычетом 1%: Blokbay никогда не хранит средства. Платежи используют ключи и URL вебхука способа оплаты «Crypto (Blokbay)»; суммы указываются в базовой валюте магазина."
+Enabled,Включено
+Title,Заголовок
+Text above the form,Текст над формой
+Button,Кнопка
+Suggested amounts,Предлагаемые суммы
+"Separated by commas, up to 8, for example 10,25,50,100.","Через запятую, до 8, например 10,25,50,100."
+Allow a custom amount,Разрешить свою сумму
+Minimum custom amount,Минимальная своя сумма
+Maximum custom amount,Максимальная своя сумма
+0 = no maximum.,0 = без ограничения.
+Purposes,Назначения
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,"По одному в строке. Одно назначение показывается текстом, несколько превращаются в список для выбора. Пусто: без назначения."
+Thank-you message,Сообщение с благодарностью
+Blokbay crypto donation form,Форма Blokbay для пожертвований в криптовалюте
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Пожертвования в криптовалюте: предложенные суммы, своя сумма и назначение, оплата сразу на ваш кошелёк."
+Empty: the title of the settings.,Пусто: заголовок из настроек.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Через запятую, до 8. Пусто: суммы из настроек."
+Separated by commas. Empty: the purposes of the settings.,Через запятую. Пусто: назначения из настроек.
+As in the settings,Как в настройках
+Yes,Да
+No,Нет
+ID,ID
+Status,Статус
+Amount,Сумма
+Currency,Валюта
+Purpose,Назначение
+Donor,Жертвователь
+Email,Email
+Message,Сообщение
+Coin,Монета
+Network,Сеть
+Transaction,Транзакция
+Created,Создано
+Amount (%1),Сумма (%1)
+Other amount,Другая сумма
+Between %1 and %2.,От %1 до %2.
+From %1.,От %1.
+Purpose: %1,Назначение: %1
+Name (optional),Имя (необязательно)
+Email for the receipt (optional),Email для квитанции (необязательно)
+Message (optional),Сообщение (необязательно)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,Монету и сеть вы выберете на следующей странице и оплатите из своего кошелька или с биржи.
+This link is not valid.,Эта ссылка недействительна.
+Donation received: %1.,Пожертвование получено: %1.
+Transaction: %1,Транзакция: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Ждём подтверждения вашего пожертвования в блокчейне. Обновите страницу через несколько минут.
+This donation was not paid in time. You can start a new one from the donation page.,Это пожертвование не было оплачено вовремя. Вы можете сделать новое на странице пожертвований.

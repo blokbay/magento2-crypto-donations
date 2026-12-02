@@ -1,0 +1,64 @@
+Crypto donations,Quyên góp bằng crypto
+Donate in crypto,Quyên góp bằng crypto
+Please choose an amount between %1 and %2.,Vui lòng chọn số tiền từ %1 đến %2.
+Please choose an amount of at least %1.,Vui lòng chọn số tiền ít nhất %1.
+Please choose a purpose from the list.,Vui lòng chọn mục đích trong danh sách.
+Please check the email address.,Vui lòng kiểm tra địa chỉ email.
+Too many attempts. Please try again in a few minutes.,Quá nhiều lần thử. Vui lòng thử lại sau vài phút.
+The form has changed. Please reload the page and try again.,Biểu mẫu đã thay đổi. Vui lòng tải lại trang và thử lại.
+Crypto donations are not available at the moment.,Hiện chưa thể quyên góp bằng tiền mã hóa.
+The crypto payment could not be created. Please try again in a few minutes.,Không thể tạo khoản thanh toán crypto. Vui lòng thử lại sau vài phút.
+Thank you,Cảm ơn bạn
+Waiting for payment,Đang chờ thanh toán
+Paid,Đã thanh toán
+Not paid in time,Không thanh toán kịp thời hạn
+Blokbay,Blokbay
+Donation form,Biểu mẫu quyên góp
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Biểu mẫu nằm ở trang /blokbaydonate và có thể thêm vào bất kỳ trang hay khối CMS nào bằng widget ""Blokbay crypto donation form"". Tiền quyên góp về ví của bạn ngay lập tức, trừ 1%: Blokbay không bao giờ giữ tiền. Thanh toán dùng khóa và URL webhook của phương thức ""Crypto (Blokbay)""; số tiền tính theo tiền tệ cơ sở của cửa hàng."
+Enabled,Bật
+Title,Tiêu đề
+Text above the form,Văn bản phía trên biểu mẫu
+Button,Nút
+Suggested amounts,Số tiền gợi ý
+"Separated by commas, up to 8, for example 10,25,50,100.","Cách nhau bằng dấu phẩy, tối đa 8, ví dụ 10,25,50,100."
+Allow a custom amount,Cho phép nhập số tiền tùy ý
+Minimum custom amount,Số tiền tùy ý tối thiểu
+Maximum custom amount,Số tiền tùy ý tối đa
+0 = no maximum.,0 = không giới hạn tối đa.
+Purposes,Mục đích
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,Mỗi dòng một mục. Một mục đích hiển thị dạng văn bản; nhiều mục đích thành danh sách để người quyên góp chọn. Để trống: không có mục đích.
+Thank-you message,Lời cảm ơn
+Blokbay crypto donation form,Biểu mẫu quyên góp tiền mã hóa Blokbay
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Quyên góp bằng tiền mã hóa: số tiền gợi ý, số tiền tùy ý và mục đích, thanh toán thẳng vào ví của bạn."
+Empty: the title of the settings.,Để trống: dùng tiêu đề trong cài đặt.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Cách nhau bằng dấu phẩy, tối đa 8. Để trống: dùng số tiền trong cài đặt."
+Separated by commas. Empty: the purposes of the settings.,Cách nhau bằng dấu phẩy. Để trống: dùng mục đích trong cài đặt.
+As in the settings,Như trong cài đặt
+Yes,Có
+No,Không
+ID,ID
+Status,Trạng thái
+Amount,Số tiền
+Currency,Tiền tệ
+Purpose,Mục đích
+Donor,Người quyên góp
+Email,Email
+Message,Lời nhắn
+Coin,Đồng tiền
+Network,Mạng
+Transaction,Giao dịch
+Created,Ngày tạo
+Amount (%1),Số tiền (%1)
+Other amount,Số tiền khác
+Between %1 and %2.,Từ %1 đến %2.
+From %1.,Từ %1.
+Purpose: %1,Mục đích: %1
+Name (optional),Tên (không bắt buộc)
+Email for the receipt (optional),Email nhận biên nhận (không bắt buộc)
+Message (optional),Lời nhắn (không bắt buộc)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,"Bạn chọn đồng tiền và mạng ở trang tiếp theo, rồi thanh toán từ ví hoặc sàn giao dịch."
+This link is not valid.,Liên kết này không hợp lệ.
+Donation received: %1.,Đã nhận quyên góp: %1.
+Transaction: %1,Giao dịch: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Chúng tôi đang chờ xác nhận khoản quyên góp của bạn trên blockchain. Hãy tải lại trang này sau vài phút.
+This donation was not paid in time. You can start a new one from the donation page.,Khoản quyên góp này không được thanh toán đúng hạn. Bạn có thể tạo khoản mới từ trang quyên góp.

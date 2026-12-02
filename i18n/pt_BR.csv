@@ -1,0 +1,64 @@
+Crypto donations,Doações em cripto
+Donate in crypto,Doar em cripto
+Please choose an amount between %1 and %2.,Escolha um valor entre %1 e %2.
+Please choose an amount of at least %1.,Escolha um valor de pelo menos %1.
+Please choose a purpose from the list.,Escolha uma finalidade da lista.
+Please check the email address.,Verifique o endereço de e-mail.
+Too many attempts. Please try again in a few minutes.,Muitas tentativas. Tente de novo em alguns minutos.
+The form has changed. Please reload the page and try again.,O formulário mudou. Recarregue a página e tente de novo.
+Crypto donations are not available at the moment.,As doações em cripto não estão disponíveis no momento.
+The crypto payment could not be created. Please try again in a few minutes.,Não foi possível criar o pagamento em cripto. Tente novamente em alguns minutos.
+Thank you,Obrigado
+Waiting for payment,Aguardando pagamento
+Paid,Paga
+Not paid in time,Não paga a tempo
+Blokbay,Blokbay
+Donation form,Formulário de doação
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","O formulário fica na página /blokbaydonate e pode ser adicionado a qualquer página ou bloco CMS com o widget ""Blokbay crypto donation form"". As doações chegam na hora à sua carteira, menos 1%: a Blokbay nunca fica com os fundos. Os pagamentos usam as chaves e a URL de webhook do método de pagamento ""Crypto (Blokbay)""; os valores estão na moeda base da loja."
+Enabled,Ativado
+Title,Título
+Text above the form,Texto acima do formulário
+Button,Botão
+Suggested amounts,Valores sugeridos
+"Separated by commas, up to 8, for example 10,25,50,100.","Separados por vírgulas, até 8, por exemplo 10,25,50,100."
+Allow a custom amount,Permitir um valor livre
+Minimum custom amount,Valor livre mínimo
+Maximum custom amount,Valor livre máximo
+0 = no maximum.,0 = sem máximo.
+Purposes,Finalidades
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,Uma por linha. Uma finalidade aparece como texto; várias viram uma lista para o doador escolher. Vazio: sem finalidade.
+Thank-you message,Mensagem de agradecimento
+Blokbay crypto donation form,Formulário Blokbay de doações em cripto
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Doe em cripto: valores sugeridos, valor livre e finalidade, pagos direto na sua carteira."
+Empty: the title of the settings.,Vazio: o título das configurações.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Separados por vírgulas, até 8. Vazio: os valores das configurações."
+Separated by commas. Empty: the purposes of the settings.,Separadas por vírgulas. Vazio: as finalidades das configurações.
+As in the settings,Como nas configurações
+Yes,Sim
+No,Não
+ID,ID
+Status,Status
+Amount,Valor
+Currency,Moeda
+Purpose,Finalidade
+Donor,Doador
+Email,E-mail
+Message,Mensagem
+Coin,Moeda
+Network,Rede
+Transaction,Transação
+Created,Criado
+Amount (%1),Valor (%1)
+Other amount,Outro valor
+Between %1 and %2.,Entre %1 e %2.
+From %1.,A partir de %1.
+Purpose: %1,Finalidade: %1
+Name (optional),Nome (opcional)
+Email for the receipt (optional),E-mail para o recibo (opcional)
+Message (optional),Mensagem (opcional)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,Você escolhe a moeda e a rede na próxima página e paga pela sua carteira ou por uma exchange.
+This link is not valid.,Este link não é válido.
+Donation received: %1.,Doação recebida: %1.
+Transaction: %1,Transação: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Estamos aguardando a confirmação da sua doação na blockchain. Recarregue esta página em alguns minutos.
+This donation was not paid in time. You can start a new one from the donation page.,Esta doação não foi paga a tempo. Você pode fazer uma nova pela página de doações.

@@ -1,0 +1,64 @@
+Crypto donations,Kripto bağışlar
+Donate in crypto,Kripto ile bağış yap
+Please choose an amount between %1 and %2.,Lütfen %1 ile %2 arasında bir tutar seç.
+Please choose an amount of at least %1.,En az %1 tutarında bir miktar seçin.
+Please choose a purpose from the list.,Listeden bir amaç seçin.
+Please check the email address.,E-posta adresini kontrol edin.
+Too many attempts. Please try again in a few minutes.,Çok fazla deneme. Birkaç dakika sonra tekrar deneyin.
+The form has changed. Please reload the page and try again.,Form değişti. Sayfayı yenileyip tekrar deneyin.
+Crypto donations are not available at the moment.,Kripto bağışlar şu anda kullanılamıyor.
+The crypto payment could not be created. Please try again in a few minutes.,Kripto ödeme oluşturulamadı. Lütfen birkaç dakika sonra tekrar dene.
+Thank you,Teşekkürler
+Waiting for payment,Ödeme bekleniyor
+Paid,Ödendi
+Not paid in time,Zamanında ödenmedi
+Blokbay,Blokbay
+Donation form,Bağış formu
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Form /blokbaydonate sayfasındadır ve ""Blokbay crypto donation form"" bileşeniyle herhangi bir CMS sayfasına veya bloğuna eklenebilir. Bağışlar yüzde 1 düşülerek hemen cüzdanınıza gelir: Blokbay paraları asla tutmaz. Ödemeler ""Crypto (Blokbay)"" ödeme yönteminin anahtarlarını ve webhook URL'sini kullanır; tutarlar mağazanın temel para birimindedir."
+Enabled,Etkin
+Title,Başlık
+Text above the form,Formun üstündeki metin
+Button,Düğme
+Suggested amounts,Önerilen tutarlar
+"Separated by commas, up to 8, for example 10,25,50,100.","Virgülle ayrılmış, en fazla 8, örneğin 10,25,50,100."
+Allow a custom amount,Serbest tutara izin ver
+Minimum custom amount,En düşük serbest tutar
+Maximum custom amount,En yüksek serbest tutar
+0 = no maximum.,0 = üst sınır yok.
+Purposes,Amaçlar
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,Her satıra bir tane. Tek amaç metin olarak gösterilir; birden fazlası bağışçının seçtiği bir listeye dönüşür. Boş: amaç yok.
+Thank-you message,Teşekkür mesajı
+Blokbay crypto donation form,Blokbay kripto bağış formu
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Kriptoyla bağış: önerilen tutarlar, serbest tutar ve amaç, doğrudan cüzdanınıza ödenir."
+Empty: the title of the settings.,Boş: ayarlardaki başlık.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Virgülle ayrılmış, en fazla 8. Boş: ayarlardaki tutarlar."
+Separated by commas. Empty: the purposes of the settings.,Virgülle ayrılmış. Boş: ayarlardaki amaçlar.
+As in the settings,Ayarlardaki gibi
+Yes,Evet
+No,Hayır
+ID,ID
+Status,Durum
+Amount,Tutar
+Currency,Para birimi
+Purpose,Amaç
+Donor,Bağışçı
+Email,E-posta
+Message,Mesaj
+Coin,Coin
+Network,Ağ
+Transaction,İşlem
+Created,Oluşturulma
+Amount (%1),Tutar (%1)
+Other amount,Başka tutar
+Between %1 and %2.,%1 ile %2 arasında.
+From %1.,%1 tutarından itibaren.
+Purpose: %1,Amaç: %1
+Name (optional),Ad (isteğe bağlı)
+Email for the receipt (optional),Makbuz için e-posta (isteğe bağlı)
+Message (optional),Mesaj (isteğe bağlı)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,"Coin ve ağı bir sonraki sayfada seçer, cüzdanınızdan veya bir borsadan ödersiniz."
+This link is not valid.,Bu bağlantı geçerli değil.
+Donation received: %1.,Bağış alındı: %1.
+Transaction: %1,İşlem: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Bağışınızın blokzincirde onaylanmasını bekliyoruz. Birkaç dakika sonra bu sayfayı yenileyin.
+This donation was not paid in time. You can start a new one from the donation page.,Bu bağış zamanında ödenmedi. Bağış sayfasından yenisini başlatabilirsiniz.

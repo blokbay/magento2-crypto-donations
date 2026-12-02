@@ -1,0 +1,64 @@
+Crypto donations,Krypto-Spenden
+Donate in crypto,In Krypto spenden
+Please choose an amount between %1 and %2.,Bitte wähle einen Betrag zwischen %1 und %2.
+Please choose an amount of at least %1.,Bitte wähle einen Betrag von mindestens %1.
+Please choose a purpose from the list.,Bitte wähle einen Zweck aus der Liste.
+Please check the email address.,Bitte prüfe die E-Mail-Adresse.
+Too many attempts. Please try again in a few minutes.,Zu viele Versuche. Bitte versuche es in ein paar Minuten erneut.
+The form has changed. Please reload the page and try again.,Das Formular hat sich geändert. Bitte lade die Seite neu und versuche es erneut.
+Crypto donations are not available at the moment.,Krypto-Spenden sind derzeit nicht verfügbar.
+The crypto payment could not be created. Please try again in a few minutes.,Die Krypto-Zahlung konnte nicht erstellt werden. Bitte versuche es in ein paar Minuten erneut.
+Thank you,Danke
+Waiting for payment,Wartet auf Zahlung
+Paid,Bezahlt
+Not paid in time,Nicht rechtzeitig bezahlt
+Blokbay,Blokbay
+Donation form,Spendenformular
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Das Formular befindet sich auf der Seite /blokbaydonate und lässt sich mit dem Widget ""Blokbay crypto donation form"" jeder CMS-Seite oder jedem CMS-Block hinzufügen. Spenden kommen sofort in deiner Wallet an, abzüglich 1 %: Blokbay hält nie die Gelder. Die Zahlungen nutzen die Schlüssel und die Webhook-URL der Zahlungsart ""Crypto (Blokbay)""; die Beträge sind in der Basiswährung des Shops."
+Enabled,Aktiviert
+Title,Titel
+Text above the form,Text über dem Formular
+Button,Schaltfläche
+Suggested amounts,Vorgeschlagene Beträge
+"Separated by commas, up to 8, for example 10,25,50,100.","Durch Kommas getrennt, bis zu 8, zum Beispiel 10,25,50,100."
+Allow a custom amount,Freien Betrag erlauben
+Minimum custom amount,Mindestbetrag (frei)
+Maximum custom amount,Höchstbetrag (frei)
+0 = no maximum.,0 = kein Höchstbetrag.
+Purposes,Zwecke
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,"Einer pro Zeile. Ein Zweck wird als Text gezeigt; mehrere werden zu einer Liste, aus der Spendende wählen. Leer: kein Zweck."
+Thank-you message,Dankesnachricht
+Blokbay crypto donation form,Blokbay-Formular für Krypto-Spenden
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Spenden in Krypto: vorgeschlagene Beträge, freier Betrag und Zweck, direkt an deine Wallet bezahlt."
+Empty: the title of the settings.,Leer: der Titel aus den Einstellungen.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Durch Kommas getrennt, bis zu 8. Leer: die Beträge aus den Einstellungen."
+Separated by commas. Empty: the purposes of the settings.,Durch Kommas getrennt. Leer: die Zwecke aus den Einstellungen.
+As in the settings,Wie in den Einstellungen
+Yes,Ja
+No,Nein
+ID,ID
+Status,Status
+Amount,Betrag
+Currency,Währung
+Purpose,Zweck
+Donor,Spender
+Email,E-Mail
+Message,Nachricht
+Coin,Coin
+Network,Netzwerk
+Transaction,Transaktion
+Created,Erstellt
+Amount (%1),Betrag (%1)
+Other amount,Anderer Betrag
+Between %1 and %2.,Zwischen %1 und %2.
+From %1.,Ab %1.
+Purpose: %1,Zweck: %1
+Name (optional),Name (optional)
+Email for the receipt (optional),E-Mail für die Bestätigung (optional)
+Message (optional),Nachricht (optional)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,Coin und Netzwerk wählst du auf der nächsten Seite und bezahlst aus deiner Wallet oder von einer Börse.
+This link is not valid.,Dieser Link ist ungültig.
+Donation received: %1.,Spende erhalten: %1.
+Transaction: %1,Transaktion: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Wir warten auf die Bestätigung deiner Spende auf der Blockchain. Lade diese Seite in ein paar Minuten neu.
+This donation was not paid in time. You can start a new one from the donation page.,Diese Spende wurde nicht rechtzeitig bezahlt. Du kannst auf der Spendenseite eine neue starten.

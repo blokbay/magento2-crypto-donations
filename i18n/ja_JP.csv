@@ -1,0 +1,64 @@
+Crypto donations,暗号資産での寄付
+Donate in crypto,暗号資産で寄付する
+Please choose an amount between %1 and %2.,%1 から %2 の間で金額を選んでください。
+Please choose an amount of at least %1.,%1 以上の金額を選んでください。
+Please choose a purpose from the list.,リストから用途を選んでください。
+Please check the email address.,メールアドレスを確認してください。
+Too many attempts. Please try again in a few minutes.,試行回数が多すぎます。数分後にもう一度お試しください。
+The form has changed. Please reload the page and try again.,フォームが変更されました。ページを再読み込みしてもう一度お試しください。
+Crypto donations are not available at the moment.,暗号資産での寄付は現在ご利用いただけません。
+The crypto payment could not be created. Please try again in a few minutes.,暗号資産の支払いを作成できませんでした。数分後にもう一度お試しください。
+Thank you,ありがとうございます
+Waiting for payment,支払い待ち
+Paid,支払い済み
+Not paid in time,期限内に未払い
+Blokbay,Blokbay
+Donation form,寄付フォーム
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.",フォームは /blokbaydonate ページにあり、ウィジェット「Blokbay crypto donation form」で任意の CMS ページやブロックに追加できます。寄付は1%を差し引いてすぐにあなたのウォレットに届きます。Blokbay が資金を預かることはありません。支払いには決済方法「Crypto (Blokbay)」のキーと Webhook URL を使い、金額はストアの基本通貨です。
+Enabled,有効
+Title,タイトル
+Text above the form,フォームの上のテキスト
+Button,ボタン
+Suggested amounts,おすすめ金額
+"Separated by commas, up to 8, for example 10,25,50,100.","カンマ区切りで8つまで（例: 10,25,50,100）。"
+Allow a custom amount,任意の金額を許可
+Minimum custom amount,任意金額の最小値
+Maximum custom amount,任意金額の最大値
+0 = no maximum.,0 = 上限なし
+Purposes,用途
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,1行に1つ。用途が1つならテキストで表示、複数なら寄付者が選ぶリストになります。空欄: 用途なし。
+Thank-you message,お礼のメッセージ
+Blokbay crypto donation form,Blokbay 暗号資産寄付フォーム
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.",暗号資産で寄付: おすすめ金額、任意の金額、用途。あなたのウォレットに直接支払われます。
+Empty: the title of the settings.,空欄: 設定のタイトル
+"Separated by commas, up to 8. Empty: the amounts of the settings.",カンマ区切りで8つまで。空欄: 設定の金額
+Separated by commas. Empty: the purposes of the settings.,カンマ区切り。空欄: 設定の用途
+As in the settings,設定どおり
+Yes,はい
+No,いいえ
+ID,ID
+Status,ステータス
+Amount,金額
+Currency,通貨
+Purpose,目的
+Donor,寄付者
+Email,メールアドレス
+Message,メッセージ
+Coin,通貨
+Network,ネットワーク
+Transaction,トランザクション
+Created,作成日
+Amount (%1),金額（%1）
+Other amount,その他の金額
+Between %1 and %2.,%1 から %2 まで。
+From %1.,%1 から。
+Purpose: %1,目的：%1
+Name (optional),お名前（任意）
+Email for the receipt (optional),受領確認用のメール（任意）
+Message (optional),メッセージ（任意）
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,次のページで通貨とネットワークを選び、ウォレットまたは取引所から支払います。
+This link is not valid.,このリンクは無効です。
+Donation received: %1.,寄付を受け付けました: %1
+Transaction: %1,トランザクション: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,ブロックチェーン上での寄付の確認を待っています。数分後にこのページを再読み込みしてください。
+This donation was not paid in time. You can start a new one from the donation page.,この寄付は期限内に支払われませんでした。寄付ページから新しく寄付できます。

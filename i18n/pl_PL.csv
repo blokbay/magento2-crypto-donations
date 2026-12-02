@@ -1,0 +1,64 @@
+Crypto donations,Darowizny w krypto
+Donate in crypto,Przekaż darowiznę w krypto
+Please choose an amount between %1 and %2.,Wybierz kwotę od %1 do %2.
+Please choose an amount of at least %1.,Wybierz kwotę co najmniej %1.
+Please choose a purpose from the list.,Wybierz cel z listy.
+Please check the email address.,Sprawdź adres e-mail.
+Too many attempts. Please try again in a few minutes.,Zbyt wiele prób. Spróbuj ponownie za kilka minut.
+The form has changed. Please reload the page and try again.,Formularz się zmienił. Odśwież stronę i spróbuj ponownie.
+Crypto donations are not available at the moment.,Darowizny w krypto są obecnie niedostępne.
+The crypto payment could not be created. Please try again in a few minutes.,Nie udało się utworzyć płatności krypto. Spróbuj ponownie za kilka minut.
+Thank you,Dziękujemy
+Waiting for payment,Czeka na płatność
+Paid,Opłacona
+Not paid in time,Nieopłacona na czas
+Blokbay,Blokbay
+Donation form,Formularz darowizny
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Formularz jest na stronie /blokbaydonate i można go dodać do dowolnej strony lub bloku CMS widżetem ""Blokbay crypto donation form"". Darowizny trafiają od razu na Twój portfel, pomniejszone o 1%: Blokbay nigdy nie przechowuje środków. Płatności używają kluczy i adresu webhooka metody płatności ""Crypto (Blokbay)""; kwoty są w walucie bazowej sklepu."
+Enabled,Włączone
+Title,Tytuł
+Text above the form,Tekst nad formularzem
+Button,Przycisk
+Suggested amounts,Sugerowane kwoty
+"Separated by commas, up to 8, for example 10,25,50,100.","Oddzielone przecinkami, do 8, np. 10,25,50,100."
+Allow a custom amount,Pozwól na dowolną kwotę
+Minimum custom amount,Minimalna dowolna kwota
+Maximum custom amount,Maksymalna dowolna kwota
+0 = no maximum.,0 = bez limitu.
+Purposes,Cele
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,Jeden w wierszu. Jeden cel wyświetla się jako tekst; kilka tworzy listę do wyboru dla darczyńcy. Puste: bez celu.
+Thank-you message,Podziękowanie
+Blokbay crypto donation form,Formularz darowizn w krypto Blokbay
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Darowizny w krypto: sugerowane kwoty, dowolna kwota i cel, wpłacane prosto na Twój portfel."
+Empty: the title of the settings.,Puste: tytuł z ustawień.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Oddzielone przecinkami, do 8. Puste: kwoty z ustawień."
+Separated by commas. Empty: the purposes of the settings.,Oddzielone przecinkami. Puste: cele z ustawień.
+As in the settings,Jak w ustawieniach
+Yes,Tak
+No,Nie
+ID,ID
+Status,Status
+Amount,Kwota
+Currency,Waluta
+Purpose,Cel
+Donor,Darczyńca
+Email,E-mail
+Message,Wiadomość
+Coin,Moneta
+Network,Sieć
+Transaction,Transakcja
+Created,Utworzono
+Amount (%1),Kwota (%1)
+Other amount,Inna kwota
+Between %1 and %2.,Od %1 do %2.
+From %1.,Od %1.
+Purpose: %1,Cel: %1
+Name (optional),Imię (opcjonalnie)
+Email for the receipt (optional),E-mail do potwierdzenia (opcjonalnie)
+Message (optional),Wiadomość (opcjonalnie)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,Monetę i sieć wybierasz na następnej stronie i płacisz z portfela lub giełdy.
+This link is not valid.,Ten link jest nieprawidłowy.
+Donation received: %1.,Darowizna otrzymana: %1.
+Transaction: %1,Transakcja: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Czekamy na potwierdzenie darowizny w blockchainie. Odśwież tę stronę za kilka minut.
+This donation was not paid in time. You can start a new one from the donation page.,Ta darowizna nie została opłacona na czas. Możesz zacząć nową na stronie darowizn.

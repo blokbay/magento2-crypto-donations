@@ -1,0 +1,64 @@
+Crypto donations,Crypto donations
+Donate in crypto,Donate in crypto
+Please choose an amount between %1 and %2.,Please choose an amount between %1 and %2.
+Please choose an amount of at least %1.,Please choose an amount of at least %1.
+Please choose a purpose from the list.,Please choose a purpose from the list.
+Please check the email address.,Please check the email address.
+Too many attempts. Please try again in a few minutes.,Too many attempts. Please try again in a few minutes.
+The form has changed. Please reload the page and try again.,The form has changed. Please reload the page and try again.
+Crypto donations are not available at the moment.,Crypto donations are not available at the moment.
+The crypto payment could not be created. Please try again in a few minutes.,The crypto payment could not be created. Please try again in a few minutes.
+Thank you,Thank you
+Waiting for payment,Waiting for payment
+Paid,Paid
+Not paid in time,Not paid in time
+Blokbay,Blokbay
+Donation form,Donation form
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store."
+Enabled,Enabled
+Title,Title
+Text above the form,Text above the form
+Button,Button
+Suggested amounts,Suggested amounts
+"Separated by commas, up to 8, for example 10,25,50,100.","Separated by commas, up to 8, for example 10,25,50,100."
+Allow a custom amount,Allow a custom amount
+Minimum custom amount,Minimum custom amount
+Maximum custom amount,Maximum custom amount
+0 = no maximum.,0 = no maximum.
+Purposes,Purposes
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.
+Thank-you message,Thank-you message
+Blokbay crypto donation form,Blokbay crypto donation form
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet."
+Empty: the title of the settings.,Empty: the title of the settings.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Separated by commas, up to 8. Empty: the amounts of the settings."
+Separated by commas. Empty: the purposes of the settings.,Separated by commas. Empty: the purposes of the settings.
+As in the settings,As in the settings
+Yes,Yes
+No,No
+ID,ID
+Status,Status
+Amount,Amount
+Currency,Currency
+Purpose,Purpose
+Donor,Donor
+Email,Email
+Message,Message
+Coin,Coin
+Network,Network
+Transaction,Transaction
+Created,Created
+Amount (%1),Amount (%1)
+Other amount,Other amount
+Between %1 and %2.,Between %1 and %2.
+From %1.,From %1.
+Purpose: %1,Purpose: %1
+Name (optional),Name (optional)
+Email for the receipt (optional),Email for the receipt (optional)
+Message (optional),Message (optional)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,You choose the coin and the network on the next page and pay from your wallet or an exchange.
+This link is not valid.,This link is not valid.
+Donation received: %1.,Donation received: %1.
+Transaction: %1,Transaction: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.
+This donation was not paid in time. You can start a new one from the donation page.,This donation was not paid in time. You can start a new one from the donation page.

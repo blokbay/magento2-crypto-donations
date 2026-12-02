@@ -1,0 +1,64 @@
+Crypto donations,Donasi kripto
+Donate in crypto,Donasi dengan kripto
+Please choose an amount between %1 and %2.,Pilih nominal antara %1 dan %2.
+Please choose an amount of at least %1.,Pilih jumlah minimal %1.
+Please choose a purpose from the list.,Pilih tujuan dari daftar.
+Please check the email address.,Periksa alamat email.
+Too many attempts. Please try again in a few minutes.,Terlalu banyak percobaan. Coba lagi dalam beberapa menit.
+The form has changed. Please reload the page and try again.,Formulir telah berubah. Muat ulang halaman dan coba lagi.
+Crypto donations are not available at the moment.,Donasi kripto saat ini tidak tersedia.
+The crypto payment could not be created. Please try again in a few minutes.,Pembayaran kripto tidak dapat dibuat. Silakan coba lagi dalam beberapa menit.
+Thank you,Terima kasih
+Waiting for payment,Menunggu pembayaran
+Paid,Dibayar
+Not paid in time,Tidak dibayar tepat waktu
+Blokbay,Blokbay
+Donation form,Formulir donasi
+"The form is on the page /blokbaydonate and can be added to any CMS page or block with the widget ""Blokbay crypto donation form"". Donations arrive in your wallet right away, minus 1%: Blokbay never holds the funds. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method; the amounts are in the base currency of the store.","Formulir ada di halaman /blokbaydonate dan bisa ditambahkan ke halaman atau blok CMS mana pun dengan widget ""Blokbay crypto donation form"". Donasi langsung masuk ke wallet Anda, dikurangi 1%: Blokbay tidak pernah menyimpan dana. Pembayaran memakai kunci dan URL webhook metode pembayaran ""Crypto (Blokbay)""; jumlahnya dalam mata uang dasar toko."
+Enabled,Aktif
+Title,Judul
+Text above the form,Teks di atas formulir
+Button,Tombol
+Suggested amounts,Nominal yang disarankan
+"Separated by commas, up to 8, for example 10,25,50,100.","Dipisahkan koma, hingga 8, misalnya 10,25,50,100."
+Allow a custom amount,Izinkan jumlah bebas
+Minimum custom amount,Jumlah bebas minimum
+Maximum custom amount,Jumlah bebas maksimum
+0 = no maximum.,0 = tanpa batas maksimum.
+Purposes,Tujuan
+One per line. One purpose is shown as text; several become a list the donor chooses from. Empty: no purpose.,Satu per baris. Satu tujuan ditampilkan sebagai teks; beberapa tujuan menjadi daftar pilihan donatur. Kosong: tanpa tujuan.
+Thank-you message,Pesan terima kasih
+Blokbay crypto donation form,Formulir donasi kripto Blokbay
+"Donate in crypto: suggested amounts, custom amount and purpose, paid straight to your wallet.","Donasi kripto: jumlah yang disarankan, jumlah bebas dan tujuan, dibayar langsung ke wallet Anda."
+Empty: the title of the settings.,Kosong: judul dari pengaturan.
+"Separated by commas, up to 8. Empty: the amounts of the settings.","Dipisahkan koma, hingga 8. Kosong: jumlah dari pengaturan."
+Separated by commas. Empty: the purposes of the settings.,Dipisahkan koma. Kosong: tujuan dari pengaturan.
+As in the settings,Sesuai pengaturan
+Yes,Ya
+No,Tidak
+ID,ID
+Status,Status
+Amount,Nominal
+Currency,Mata uang
+Purpose,Tujuan
+Donor,Donatur
+Email,Email
+Message,Pesan
+Coin,Koin
+Network,Jaringan
+Transaction,Transaksi
+Created,Dibuat
+Amount (%1),Jumlah (%1)
+Other amount,Jumlah lain
+Between %1 and %2.,Antara %1 dan %2.
+From %1.,Mulai %1.
+Purpose: %1,Tujuan: %1
+Name (optional),Nama (opsional)
+Email for the receipt (optional),Email untuk tanda terima (opsional)
+Message (optional),Pesan (opsional)
+You choose the coin and the network on the next page and pay from your wallet or an exchange.,Anda memilih koin dan jaringan di halaman berikutnya lalu membayar dari wallet atau exchange.
+This link is not valid.,Tautan ini tidak valid.
+Donation received: %1.,Donasi diterima: %1.
+Transaction: %1,Transaksi: %1
+We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.,Kami menunggu konfirmasi donasi Anda di blockchain. Muat ulang halaman ini dalam beberapa menit.
+This donation was not paid in time. You can start a new one from the donation page.,Donasi ini tidak dibayar tepat waktu. Anda bisa memulai yang baru dari halaman donasi.

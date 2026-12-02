@@ -1,0 +1,31 @@
+<?php
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+/** @var \Blokbay\Donations\Block\Thanks $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$row = $block->getDonation();
+?>
+<?php if (!$row): ?>
+    <div class="message error"><span><?= $escaper->escapeHtml(__('This link is not valid.')) ?></span></div>
+<?php elseif ($row['status'] === 'paid'): ?>
+    <div class="blokbay-donate-thanks" data-status="paid">
+        <p><strong><?= $escaper->escapeHtml($block->getThanks()) ?></strong></p>
+        <p><?= $escaper->escapeHtml(__('Donation received: %1.', $block->money($row))) ?>
+            <?php if ((string) $row['purpose'] !== ''): ?>
+                <?= $escaper->escapeHtml(__('Purpose: %1', $row['purpose'])) ?>
+            <?php endif; ?>
+        </p>
+        <?php if ((string) $row['tx'] !== ''): ?>
+            <p><small><?= $escaper->escapeHtml(__('Transaction: %1', $row['tx'])) ?></small></p>
+        <?php endif; ?>
+    </div>
+<?php elseif ($row['status'] === 'pending'): ?>
+    <div class="message notice blokbay-donate-thanks" data-status="pending">
+        <span><?= $escaper->escapeHtml(__('We are waiting for the confirmation of your donation on the blockchain. Reload this page in a few minutes.')) ?></span>
+    </div>
+<?php else: ?>
+    <div class="message warning blokbay-donate-thanks" data-status="expired">
+        <span><?= $escaper->escapeHtml(__('This donation was not paid in time. You can start a new one from the donation page.')) ?></span>
+    </div>
+<?php endif; ?>

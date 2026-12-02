@@ -1,0 +1,30 @@
+{
+    "blokbay_donation": {
+        "column": {
+            "entity_id": true,
+            "status": true,
+            "store_id": true,
+            "amount": true,
+            "currency": true,
+            "purpose": true,
+            "donor_name": true,
+            "email": true,
+            "message": true,
+            "reference": true,
+            "payment_id": true,
+            "token": true,
+            "coin": true,
+            "network": true,
+            "tx": true,
+            "paid_at": true,
+            "created_at": true
+        },
+        "index": {
+            "BLOKBAY_DONATION_STATUS": true,
+            "BLOKBAY_DONATION_PAYMENT_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}
